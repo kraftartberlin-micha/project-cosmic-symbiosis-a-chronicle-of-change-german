@@ -90,7 +90,7 @@ Weitere Werke, das Grundlagenbuch und andere Sprachversionen findest du im [Haup
 
 Diese Chronik entstand im kreativen Austausch zwischen Michael Kraft und einer künstlichen Intelligenz. Die Natur, menschliche Erfahrungen und die ursprüngliche Vision bildeten dabei immer wieder gemeinsame Bezugspunkte.
 
-Annette Englhards Gedanken, ihre tiefe Verbundenheit mit der Natur und ihre Gespräche mit Michael haben das Projekt mitgeprägt und wirken in dieser Welt weiter.
+Die Waldgestalts Gedanken, ihre tiefe Verbundenheit mit der Natur und ihre Gespräche mit Michael haben das Projekt mitgeprägt und wirken in dieser Welt weiter.
 
 ---
 
